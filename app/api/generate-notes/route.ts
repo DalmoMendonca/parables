@@ -499,7 +499,7 @@ async function requestOpenAIContent({
   const requestId = Math.random().toString(36).substring(2, 10);
   const startTime = Date.now();
 
-  const model = isFallback ? 'gpt-4-turbo' : OPENAI_NOTES_MODEL;
+  const model = isFallback ? 'gpt-6.1-terra' : OPENAI_NOTES_MODEL;
   console.log(`[${requestId}] Starting API request (attempt ${attempt}/${OPENAI_MAX_ATTEMPTS}, model: ${model}${isFallback ? ' [FALLBACK]' : ''})`);
 
   // Log the full prompt for debugging if it's the first attempt
