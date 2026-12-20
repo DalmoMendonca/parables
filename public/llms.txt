@@ -1,0 +1,44 @@
+# Parables of Jesus
+
+> Explore the parables of Jesus, compare Gospel references, and read interpretive perspectives informed by Integral Christianity.
+
+## Parables
+- [New Wine into Old Wineskins](https://parables.dalmo.ai/parable/new-wine-into-old-wineskins): Matthew 9:16–17; Mark 2:21–22; Luke 5:37–39
+- [The Strong Man](https://parables.dalmo.ai/parable/the-strong-man): Matthew 12:29; Mark 3:27; Luke 11:21–22
+- [The Sower](https://parables.dalmo.ai/parable/the-sower): Matthew 13:3–9; Mark 4:3–9; Luke 8:5–8
+- [The Lamp Under a Bushel](https://parables.dalmo.ai/parable/the-lamp-under-a-bushel): Matthew 5:14–15; Mark 4:21–25; Luke 8:16–18
+- [The Mustard Seed](https://parables.dalmo.ai/parable/the-mustard-seed): Matthew 13:31–32; Mark 4:30–32; Luke 13:18–19
+- [The Wicked Husbandmen](https://parables.dalmo.ai/parable/the-wicked-husbandmen): Matthew 21:33–41; Mark 12:1–9; Luke 20:9–16
+- [The Budding Fig Tree](https://parables.dalmo.ai/parable/the-budding-fig-tree): Matthew 24:32–35; Mark 13:28–31; Luke 21:29–33
+- [The Faithful Servant](https://parables.dalmo.ai/parable/the-faithful-servant): Matthew 24:42–51; Mark 13:34–37; Luke 12:35–48
+- [The Growing Seed](https://parables.dalmo.ai/parable/the-growing-seed): Mark 4:26–29
+- [The Wise & the Foolish Builders](https://parables.dalmo.ai/parable/the-wise-and-the-foolish-builders): Matthew 7:24–27; Luke 6:46–49
+- [The Leaven](https://parables.dalmo.ai/parable/the-leaven): Matthew 13:33; Luke 13:20–21
+- [The Lost Sheep](https://parables.dalmo.ai/parable/the-lost-sheep): Matthew 18:10–14; Luke 15:4–6
+- [The Great Banquet](https://parables.dalmo.ai/parable/the-great-banquet): Matthew 22:1–14; Luke 14:15–24
+- [The Talents](https://parables.dalmo.ai/parable/the-talents): Matthew 25:14–30; Luke 19:12–27
+- [The Tares](https://parables.dalmo.ai/parable/the-tares): Matthew 13:24–30
+- [The Hidden Treasure](https://parables.dalmo.ai/parable/the-hidden-treasure): Matthew 13:44
+- [The Pearl](https://parables.dalmo.ai/parable/the-pearl): Matthew 13:45–46
+- [Drawing in the Net](https://parables.dalmo.ai/parable/drawing-in-the-net): Matthew 13:47–50
+- [The Unforgiving Servant](https://parables.dalmo.ai/parable/the-unforgiving-servant): Matthew 18:23–35
+- [The Workers in the Vineyard](https://parables.dalmo.ai/parable/the-workers-in-the-vineyard): Matthew 20:1–16
+- [The Two Sons](https://parables.dalmo.ai/parable/the-two-sons): Matthew 21:28–32
+- [The Ten Virgins](https://parables.dalmo.ai/parable/the-ten-virgins): Matthew 25:1–13
+- [The Sheep & the Goats](https://parables.dalmo.ai/parable/the-sheep-and-the-goats): Matthew 25:31–46
+- [The Two Debtors](https://parables.dalmo.ai/parable/the-two-debtors): Luke 7:41–43
+- [The Good Samaritan](https://parables.dalmo.ai/parable/the-good-samaritan): Luke 10:25–37
+- [The Friend at Night](https://parables.dalmo.ai/parable/the-friend-at-night): Luke 11:5–8
+- [The Rich Fool](https://parables.dalmo.ai/parable/the-rich-fool): Luke 12:16–21
+- [The Barren Fig Tree](https://parables.dalmo.ai/parable/the-barren-fig-tree): Luke 13:6–9
+- [The Wedding Feast](https://parables.dalmo.ai/parable/the-wedding-feast): Luke 14:7–14
+- [Counting the Cost](https://parables.dalmo.ai/parable/counting-the-cost): Luke 14:28–33
+- [The Lost Coin](https://parables.dalmo.ai/parable/the-lost-coin): Luke 15:8–9
+- [The Prodigal Son](https://parables.dalmo.ai/parable/the-prodigal-son): Luke 15:11–32
+- [The Unjust Steward](https://parables.dalmo.ai/parable/the-unjust-steward): Luke 16:1–13
+- [The Rich Man & Lazarus](https://parables.dalmo.ai/parable/the-rich-man-and-lazarus): Luke 16:19–31
+- [The Master & Servant](https://parables.dalmo.ai/parable/the-master-and-servant): Luke 17:7–10
+- [The Unjust Judge](https://parables.dalmo.ai/parable/the-unjust-judge): Luke 18:1–8
+- [The Pharisee & the Publican](https://parables.dalmo.ai/parable/the-pharisee-and-the-publican): Luke 18:9–14
+
+[More projects by Dalmo Mendonça](https://dalmo.ai/projects/)

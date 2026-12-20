@@ -5,8 +5,12 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Parables.io - Explore the Parables of Jesus',
-  description: 'Discover the timeless wisdom of Jesus through the lens of Integral Christianity',
+  metadataBase: new URL('https://parables.dalmo.ai'),
+  title: {default: "Parables of Jesus | Gospel Texts & Integral Christianity", template: '%s | Parables'},
+  description: "Explore the parables of Jesus, compare Gospel references, and read interpretive perspectives informed by Integral Christianity.",
+  alternates: {canonical: '/'},
+  openGraph: {type: 'website', url: '/', siteName: 'Parables', title: "Parables of Jesus | Gospel Texts & Integral Christianity", description: "Explore the parables of Jesus, compare Gospel references, and read interpretive perspectives informed by Integral Christianity."},
+  twitter: {card: 'summary', title: "Parables of Jesus | Gospel Texts & Integral Christianity", description: "Explore the parables of Jesus, compare Gospel references, and read interpretive perspectives informed by Integral Christianity."},
 };
 
 export default function RootLayout({
